@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>JUNYHEL — Registro</title>
+<link rel="stylesheet" href="../css/colores.css">
+<link rel="stylesheet" href="../css/styleInicio.css">
+<link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+<main class="registro-page">
+<section class="registro-card">
+<a href="../index.html" class="link small">← Volver</a>
+<h2>Crear cuenta</h2>
+
+
+<form id="registroForm" class="form" novalidate>
+<label for="name">Nombre completo</label>
+<input id="name" name="name" type="text" required>
+
+
+<label for="emailReg">Correo</label>
+<input id="emailReg" name="emailReg" type="email" required>
+
+
+<label for="passwordReg">Contraseña</label>
+<input id="passwordReg" name="passwordReg" type="password" required>
+
+
+<label for="passwordConfirm">Confirmar contraseña</label>
+<input id="passwordConfirm" name="passwordConfirm" type="password" required>
+
+
+<div class="form-actions">
+<button type="submit" class="btn primary">Registrar</button>
+</div>
+
+
+<p id="registroMsg" class="info"></p>
+</form>
+</section>
+</main>
+
+
+<script src="../js/storage.js"></script>
+<script src="../js/validaciones.js"></script>
+<script src="../js/sesion.js"></script>
+</body>
+</html>

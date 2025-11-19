@@ -1,0 +1,8 @@
+.form{display:flex;flex-direction:column;gap:0.6rem}
+.form label{font-size:0.9rem;color: azure;}
+.form input{padding:0.8rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:#0f0f0f;color:var(--white)}
+.btn{padding:0.7rem 1rem;border-radius:8px;border:0;cursor:pointer}
+.btn.primary{background:var(--neon);color:#000}
+.form-actions{display:flex;gap:1rem;align-items:center;margin-top:0.8rem}
+.error{color:#ff6b6b;margin-top:0.6rem}
+.info{color:var(--neon);margin-top:0.6rem}

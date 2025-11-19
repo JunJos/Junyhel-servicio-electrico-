@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicios de Electricidad - JUNYHEL</title>
+<link rel="stylesheet" href="../css/colores.css">
+<link rel="stylesheet" href="../css/styleInicio.css">
+<link rel="stylesheet" href="../css/sidebar.css">
+<link rel="stylesheet" href="../css/formularios.css">
+<style>
+.service-card { display:flex; align-items:flex-start; gap:1rem; margin-bottom:2rem; padding:1rem; background:var(--card); border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.4);}
+.service-img, .service-gatito { width:140px; height:auto; border-radius:8px;}
+.service-text { overflow:hidden; flex:1;}
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <img src="../imagenes/logo.png" alt="JUNYHEL" class="logo">
+    <h1>JUNYHEL</h1>
+  </div>
+  <nav>
+      <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="perfil.html" class="active">Perfil</a></li>
+        <li><a href="configuracion.html">Configuración</a></li>
+        <li><a href="solicitudes.html">Solicitar Servicio</a></li>
+        <li><a href="servicios-electricidad.html" class="servicio-link">*Electricidad</a></li>
+        <li><a href="servicios-seguridad.html" class="servicio-link">*Seguridad</a></li>
+        <li><a href="servicios-redes.html" class="servicio-link">*Redes</a></li>
+        <li><a href="servicios-educacion.html" class="servicio-link">*Educación</a></li>
+        <li><a href="servicios-especiales.html" class="servicio-link">*Especiales</a></li>
+        <li><a href="nosotros.html" class="servicio-link">Nosotros</a></li>
+        <li><a href="../index.html">Cerrar sesión</a></li>
+      </ul>
+  </nav>
+</aside>
+
+<main class="main-content">
+  <section class="banner">
+    <img src="../imagenes/electricidad.png" alt="Servicios de Electricidad" class="banner-img">
+    <div class="banner-text">
+      <h1>Servicios de Electricidad</h1>
+    </div>
+  </section>
+<section class="services-section">
+  <h2>Servicios de Electricidad</h2>
+
+  <!-- Subservicio 1: Instalaciones Residenciales -->
+  <div class="service-card">
+    <img src="../imagenes/electricidad_residencial.png" alt="Electricidad Residencial" class="service-img">
+    <div class="service-text">
+      <h3>Instalaciones Residenciales</h3>
+      <p>
+        Montaje de enchufes, interruptores y luminarias. Diseño e implementación de circuitos eléctricos seguros
+        para hogares, con asesoría sobre eficiencia energética.
+      </p>
+    </div>
+  </div>
+
+  <!-- Subservicio 2: Instalaciones Comerciales -->
+  <div class="service-card">
+    <img src="../imagenes/electricidad_comercial.png" alt="Electricidad Comercial" class="service-img">
+    <div class="service-text">
+      <h3>Instalaciones Comerciales</h3>
+      <p>
+        Sistemas eléctricos para oficinas y comercios. Incluye iluminación profesional, tableros, seguridad
+        eléctrica y mantenimiento preventivo.
+      </p>
+    </div>
+  </div>
+
+  <!-- Subservicio 3: Reparaciones y Mantenimiento -->
+  <div class="service-card">
+    <img src="../imagenes/electricidad_mantenimiento.png" alt="Mantenimiento eléctrico" class="service-img">
+    <div class="service-text">
+      <h3>Reparaciones y Mantenimiento</h3>
+      <p>
+        Diagnóstico de fallas eléctricas, reparación de cortocircuitos y mantenimiento de equipos y electrodomésticos.
+        Garantizamos seguridad y confiabilidad en cada intervención.
+      </p>
+    </div>
+  </div>
+
+  <!-- Subservicio 4: Automatización y Domótica -->
+  <div class="service-card">
+    <img src="../imagenes/electricidad_domotica.png" alt="Domótica" class="service-img">
+    <div class="service-text">
+      <h3>Automatización y Domótica</h3>
+      <p>
+        Instalación de sistemas inteligentes para control de iluminación, electrodomésticos y seguridad.
+        Control remoto y eficiencia energética para hogares y oficinas.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+</main>
+</body>
+</html>

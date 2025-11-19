@@ -1,0 +1,19 @@
+.sidebar{
+  position: fixed;
+  left:0;
+  top:0;
+  width:220px;
+  height:100%;
+  background: var(--card);
+  padding:1rem;
+  display:flex;
+  flex-direction:column;
+}
+
+.sidebar .logo{width:50px; margin-bottom:0.5rem}
+.sidebar h1{font-size:1.2rem; color:var(--neon); margin-bottom:1rem}
+.sidebar nav ul{list-style:none; padding:0}
+.sidebar nav ul li{margin-bottom:1rem}
+.sidebar nav ul li a{color:var(--white); text-decoration:none}
+.sidebar nav ul li a:hover{color:var(--neon)}
+.main-content{margin-left:240px; padding:1rem}

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JUNYHEL — Inicio</title>
+  <link rel="stylesheet" href="../css/colores.css">
+  <link rel="stylesheet" href="../css/styleInicio.css">
+  <link rel="stylesheet" href="../css/sidebar.css">
+  <style>
+    /* Banner */
+    .banner {
+      position: relative;
+      margin-left: 260px; /* espacio para sidebar */
+      overflow: hidden;
+    }
+    .banner-img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      display: block;
+    }
+    .banner-text {
+      position: absolute;
+      top: 30%;
+      left: 50%;
+      transform: translate(-50%, -30%);
+      color: var(--white);
+      text-align: center;
+    }
+    .banner-text h1 { color: var(--neon); font-size:2.5rem; }
+    .banner-text p { font-size:1.2rem; margin:0.5rem 0; }
+    .gatito-float { width: 120px; animation: float 4s ease-in-out infinite; }
+
+    /* Servicios destacados */
+    .services-section {
+      margin-left: 260px; 
+      background: #0d0d0d;
+      padding: 2rem;
+      border-radius: 12px;
+      margin-top: 2rem;
+    }
+    .services-section h2 {
+      color: var(--neon);
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .services {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .servicio {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      background: var(--card);
+      border: 2px solid var(--muted);
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .servicio:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(57,255,20,0.7);
+    }
+    .servicio-img {
+      position: relative;
+      width: 150px;
+      flex-shrink: 0;
+    }
+    .servicio-img img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    .gatito-servicio {
+      position: absolute;
+      bottom: -10px;
+      right: -10px;
+      width: 50px;
+      animation: float 3s ease-in-out infinite;
+    }
+    .servicio-text h3 { color: var(--neon); text-shadow: 0 0 5px var(--neon); margin-bottom:0.5rem; }
+    .servicio-text p { color: var(--white); margin:0; font-weight:500; }
+
+    @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <img src="../imagenes/logo.png" alt="JUNYHEL" class="logo">
+      <h1>JUNYHEL</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="perfil.html" class="active">Perfil</a></li>
+        <li><a href="configuracion.html">Configuración</a></li>
+        <li><a href="solicitudes.html">Solicitar Servicio</a></li>
+        <li><a href="servicios-electricidad.html" class="servicio-link">*Electricidad</a></li>
+        <li><a href="servicios-seguridad.html" class="servicio-link">*Seguridad</a></li>
+        <li><a href="servicios-redes.html" class="servicio-link">*Redes</a></li>
+        <li><a href="servicios-educacion.html" class="servicio-link">*Educación</a></li>
+        <li><a href="servicios-especiales.html" class="servicio-link">*Especiales</a></li>
+        <li><a href="nosotros.html" class="servicio-link">Nosotros</a></li>
+        <li><a href="../index.html">Cerrar sesión</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Banner -->
+  <section class="banner">
+    <img src="../imagenes/banner.jpg" alt="Banner principal" class="banner-img">
+    <div class="banner-text">
+      <h1>Bienvenido a JUNYHEL</h1>
+      <p>Servicios integrales en Electricidad y Tecnología</p>
+      <img src="../imagenes/gatito.png" alt="Gatito eléctrico" class="gatito-float">
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="services-section">
+    <h2>Nuestros Servicios</h2>
+    <div class="services">
+
+      <!-- Electricidad -->
+      <div class="servicio" style="border:3px solid var(--neon); box-shadow:0 0 25px rgba(57,255,20,0.7);">
+        <div class="servicio-img">
+          <img src="../imagenes/electricidad.png" alt="Electricidad">
+          <img src="../imagenes/gatito_electricidad.png" class="gatito-servicio">
+        </div>
+        <div class="servicio-text">
+          <h3>Instalaciones Eléctricas</h3>
+          <p>Enchufes, interruptores, luminarias, control de luces, refuerzo de circuitos y mantenimiento de electrodomésticos. ¡Servicio prioritario!</p>
+        </div>
+      </div>
+
+      <!-- Seguridad -->
+      <div class="servicio">
+        <div class="servicio-img">
+          <img src="../imagenes/camaras.png" alt="Seguridad electrónica">
+          <img src="../imagenes/gatito_camara.png" class="gatito-servicio">
+        </div>
+        <div class="servicio-text">
+          <h3>Seguridad Electrónica</h3>
+          <p>Instalación de cámaras, alarmas y sensores de movimiento con monitoreo remoto.</p>
+        </div>
+      </div>
+
+      <!-- Redes -->
+      <div class="servicio">
+        <div class="servicio-img">
+          <img src="../imagenes/redes.png" alt="Redes y tecnología">
+          <img src="../imagenes/gatito_redes.png" class="gatito-servicio">
+        </div>
+        <div class="servicio-text">
+          <h3>Redes y Tecnología</h3>
+          <p>Configuración de redes WiFi, routers, computadoras y automatización del hogar.</p>
+        </div>
+      </div>
+
+      <!-- Educación -->
+      <div class="servicio">
+        <div class="servicio-img">
+          <img src="../imagenes/educacion.png" alt="Educación y capacitación">
+          <img src="../imagenes/gatito_libro.png" class="gatito-servicio">
+        </div>
+        <div class="servicio-text">
+          <h3>Educación y Capacitación</h3>
+          <p>Clases a domicilio o en línea, talleres de seguridad y uso de herramientas eléctricas.</p>
+        </div>
+      </div>
+
+      <!-- Especiales -->
+      <div class="servicio">
+        <div class="servicio-img">
+          <img src="../imagenes/duchas.png" alt="Servicios especializados">
+          <img src="../imagenes/gatito_ducha.png" class="gatito-servicio">
+        </div>
+        <div class="servicio-text">
+          <h3>Servicios Especiales</h3>
+          <p>Instalación y mantenimiento de duchas eléctricas, bombas de agua y otros equipos.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WhatsApp flotante -->
+  <a class="whatsapp-float" href="https://wa.me/59179559806" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967..."></path>
+    </svg>
+  </a>
+
+</body>
+</html>

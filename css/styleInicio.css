@@ -1,0 +1,67 @@
+/* Layout básico para login/registro/banner */
+.login-page, .registro-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem}
+.login-card, .registro-card{background:linear-gradient(180deg, rgba(57,255,20,0.04), rgba(57,255,20,0.02)), var(--card); padding:2rem; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,0.6); width:100%; max-width:980px; display:grid; grid-template-columns:1fr 360px; gap:1.5rem}
+
+.brand{padding:0 1rem}
+.brand .logo{width:78px;height:78px;object-fit:contain}
+.brand h1{margin:0;font-size:1.8rem; color:var(--neon)}
+.brand p.tag{margin:0.4rem 0 1rem;color:var(--muted)}
+
+.mascota{display:flex;align-items:center;justify-content:center}
+.gatito{width:220px; transform-origin:center; animation:float 4s ease-in-out infinite}
+
+@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+
+.whatsapp-float{position:fixed;right:18px;bottom:18px;background:var(--neon);color:#000;border-radius:50%;width:54px;height:54px;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,0.5)}
+
+.link{color:var(--neon);text-decoration:none}
+/* Banner */
+.banner{
+  position: relative;
+  width: 100%;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.banner-img{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.5;
+}
+
+.banner-text{
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  color: var(--white);
+}
+
+.gatito-float{
+  width: 150px;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Servicios */
+.services{display: grid; gap:2rem; padding:2rem}
+.servicio{display:flex; gap:1.5rem; align-items:center}
+.servicio-img{position:relative; width:200px}
+.servicio-img img.gatito-servicio{
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:80px;
+  animation: float 3s ease-in-out infinite;
+}
+.servicio-text h3{margin:0 0 0.5rem 0}
+.servicio-text p{margin:0}
+
+/* About */
+.about{padding:2rem; max-width:900px; margin:auto}
+.about h2{margin-top:1.5rem; color:var(--neon)}
+.about ul{list-style:none; padding:0}
+.about ul li{margin-bottom:0.3rem}
